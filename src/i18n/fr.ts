@@ -49,6 +49,7 @@ export const fr = {
   skills: {
     label: 'Compétences',
     title: 'Ce que je sais faire',
+    level: 'Niveau : bases',
     usedIn: 'Utilisé dans',
     items: {
       web: {

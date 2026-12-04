@@ -70,7 +70,7 @@ dépendance sans justifier : pourquoi, ce qu'elle apporte, pourquoi pas une solu
 - Ton humain, précis, simple. Pas de phrases marketing génériques.
 - Compétences (liste de Pierre, déc. 2026, niveau « connaissances de base » sauf l'IA) :
   Python, JavaScript, HTML, CSS ; SQL, MySQL ; GitHub ; 1C, SPSS ; outils d'IA et prompt
-  engineering. Ne rien ajouter sans son accord. Ne pas prétendre à un niveau avancé.
+  engineering. Ne rien ajouter sans son accord. Ne pas prétendre à un niveau avancé : chaque bloc affiche « Niveau : bases ».
 - Projets : PronoMax (en ligne : Android, iPhone et ordinateur), mis en avant dans le hero ;
   Kilos Russie ↔ Afrique (en pause depuis décembre 2026 : page conservée, sans lien vers le
   site ni bouton « essayer »). Le site ne montre que des projets achevés et en ligne : pas de

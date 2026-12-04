@@ -14,7 +14,12 @@ export function Skills({ lang }: { lang: Lang }) {
           const item = t.skills.items[group.id]
           return (
             <li key={group.id} className="border-paper border-t pt-6">
-              <h3 className="font-display text-xl font-medium">{item.title}</h3>
+              <div className="flex flex-col gap-2">
+                <h3 className="font-display text-xl font-medium">{item.title}</h3>
+                <span className="tracking-label text-muted text-xs font-semibold uppercase">
+                  {t.skills.level}
+                </span>
+              </div>
               <p className="text-muted mt-3 max-w-md leading-relaxed">{item.text}</p>
               <ul className="mt-6 flex flex-wrap gap-2.5">
                 {group.tags.map((tag) => (

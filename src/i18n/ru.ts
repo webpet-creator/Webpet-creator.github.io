@@ -50,6 +50,7 @@ export const ru: Dict = {
   skills: {
     label: 'Навыки',
     title: 'Что я умею',
+    level: 'Уровень: базовый',
     usedIn: 'Применено в',
     items: {
       web: {

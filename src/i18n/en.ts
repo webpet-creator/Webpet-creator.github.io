@@ -50,6 +50,7 @@ export const en: Dict = {
   skills: {
     label: 'Skills',
     title: 'What I know',
+    level: 'Level: basics',
     usedIn: 'Used in',
     items: {
       web: {
