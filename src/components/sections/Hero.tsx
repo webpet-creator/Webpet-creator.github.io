@@ -8,7 +8,8 @@ import { LabelField, LabelList } from '../ui/LabelField'
 
 export function Hero({ lang }: { lang: Lang }) {
   const t = getDict(lang)
-  const featured = projects[0]
+  // Le premier projet en ligne est mis en avant.
+  const featured = projects.find((project) => project.status === 'live') ?? projects[0]
   const projectHref = `/${lang}/projects/${featured.slug}`
 
   return (
@@ -42,7 +43,7 @@ export function Hero({ lang }: { lang: Lang }) {
             >
               <span className="tracking-label flex justify-between text-xs font-semibold uppercase">
                 <span>{t.hero.cardLabel}</span>
-                <span>{t.status.live}</span>
+                <span>{featured.status === 'live' ? t.status.live : t.status.paused}</span>
               </span>
               <span className="font-display mt-5 block text-2xl leading-tight font-extrabold lg:text-3xl">
                 {featured.name}

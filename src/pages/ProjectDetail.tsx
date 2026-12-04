@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router'
 import { ButtonLink } from '../components/ui/ButtonLink'
 import { Container } from '../components/ui/Container'
 import { LabelField, LabelList } from '../components/ui/LabelField'
-import { Tag } from '../components/ui/Tag'
+import { StatusTag } from '../components/ui/StatusTag'
 import { caseStudies } from '../data/caseStudies'
 import { getProject } from '../data/projects'
 import { getDict, type Lang } from '../i18n'
@@ -43,7 +43,7 @@ export function ProjectDetail({ lang }: { lang: Lang }) {
             <p className="tracking-label text-muted text-sm font-semibold uppercase">
               {project.category[lang]} · {project.year}
             </p>
-            <Tag variant="solid">{t.status.live}</Tag>
+            <StatusTag status={project.status} lang={lang} />
           </div>
         </div>
 
@@ -140,9 +140,11 @@ export function ProjectDetail({ lang }: { lang: Lang }) {
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed lg:text-xl">{text.tryText}</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
-            <ButtonLink href={mainAction.href} variant="ink" arrow>
-              {mainAction.label}
-            </ButtonLink>
+            {mainAction && (
+              <ButtonLink href={mainAction.href} variant="ink" arrow>
+                {mainAction.label}
+              </ButtonLink>
+            )}
             {otherActions.map((action) => (
               <ButtonLink key={action.href} href={action.href} variant="ink-outline">
                 {action.label}

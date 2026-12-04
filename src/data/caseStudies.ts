@@ -31,9 +31,8 @@ export interface CaseStudy {
   text: Record<Lang, CaseStudyText>
 }
 
-const KILOS_BOT = 'https://t.me/KilosAfriqueBot'
-const KILOS_SITE = 'https://kilosafrique.duckdns.org/'
 const PRONO_SITE = 'https://pronomax-6c96b.web.app/'
+const PRONO_WEB_APP = 'https://pronomax-6c96b.web.app/app'
 const PRONO_TELEGRAM = 'https://t.me/PronoMax_Agent'
 
 /** Une étude de cas par slug de projet `live`. */
@@ -111,12 +110,10 @@ export const caseStudies: Record<string, CaseStudy> = {
             note: 'Chiffres affichés sur le site de Kilos le 26 octobre 2026.',
           },
         ],
-        tryTitle: 'Essayer Kilos',
-        tryText: 'Le service est gratuit et ouvert à tous, sur Telegram et sur le web.',
-        actions: [
-          { label: 'Ouvrir le bot', href: KILOS_BOT },
-          { label: 'Voir le site', href: KILOS_SITE },
-        ],
+        tryTitle: 'Projet en pause',
+        tryText:
+          'Kilos Russie ↔ Afrique est en pause pour le moment. Cette page décrit le service tel qu’il fonctionnait.',
+        actions: [],
       },
       en: {
         role: 'Idea, design, development and deployment',
@@ -186,12 +183,10 @@ export const caseStudies: Record<string, CaseStudy> = {
             note: 'Figures shown on the Kilos website on 26 October 2026.',
           },
         ],
-        tryTitle: 'Try Kilos',
-        tryText: 'The service is free and open to everyone, on Telegram and on the web.',
-        actions: [
-          { label: 'Open the bot', href: KILOS_BOT },
-          { label: 'See the website', href: KILOS_SITE },
-        ],
+        tryTitle: 'Project on hold',
+        tryText:
+          'Kilos Russie ↔ Afrique is on hold for now. This page describes the service as it worked.',
+        actions: [],
       },
       ru: {
         role: 'Идея, проектирование, разработка и запуск',
@@ -261,12 +256,10 @@ export const caseStudies: Record<string, CaseStudy> = {
             note: 'Данные с сайта Kilos на 26 октября 2026 года.',
           },
         ],
-        tryTitle: 'Попробовать Kilos',
-        tryText: 'Сервис бесплатный и открыт для всех — в Telegram и на сайте.',
-        actions: [
-          { label: 'Открыть бота', href: KILOS_BOT },
-          { label: 'Открыть сайт', href: KILOS_SITE },
-        ],
+        tryTitle: 'Проект на паузе',
+        tryText:
+          'Kilos Russie ↔ Afrique сейчас на паузе. На этой странице описано, как работал сервис.',
+        actions: [],
       },
     },
   },
@@ -317,15 +310,16 @@ export const caseStudies: Record<string, CaseStudy> = {
           {
             heading: 'Technique et mise en ligne',
             paragraphs: [
-              'L’application Android est construite avec React Native et Expo. Elle se télécharge directement depuis le site, hébergé sur Firebase. Une version iPhone est prévue.',
+              'L’application est construite avec React Native et Expo, et hébergée sur Firebase. Sur Android, elle se télécharge directement depuis le site. Sur iPhone et sur ordinateur, elle s’utilise dans le navigateur : sur iPhone, on l’ajoute à l’écran d’accueil depuis Safari et elle s’ouvre comme une application.',
             ],
           },
         ],
         tryTitle: 'Essayer PronoMax',
         tryText:
-          'L’application Android se télécharge depuis le site, avec sept jours de VIP offerts.',
+          'Sur Android, sur iPhone ou sur ordinateur, avec sept jours de VIP offerts à l’inscription.',
         actions: [
-          { label: 'Voir le site', href: PRONO_SITE },
+          { label: 'Télécharger pour Android', href: PRONO_SITE },
+          { label: 'iPhone et ordinateur', href: PRONO_WEB_APP },
           { label: 'Canal Telegram', href: PRONO_TELEGRAM },
         ],
       },
@@ -371,14 +365,15 @@ export const caseStudies: Record<string, CaseStudy> = {
           {
             heading: 'Tech and launch',
             paragraphs: [
-              'The Android app is built with React Native and Expo. It is downloaded directly from the website, hosted on Firebase. An iPhone version is planned.',
+              'The app is built with React Native and Expo, and hosted on Firebase. On Android, it is downloaded directly from the website. On iPhone and on a computer, it runs in the browser: on iPhone, you add it to the home screen from Safari and it opens like an app.',
             ],
           },
         ],
         tryTitle: 'Try PronoMax',
-        tryText: 'The Android app is downloaded from the website, with seven days of VIP included.',
+        tryText: 'On Android, iPhone or a computer, with seven days of VIP on sign-up.',
         actions: [
-          { label: 'See the website', href: PRONO_SITE },
+          { label: 'Download for Android', href: PRONO_SITE },
+          { label: 'iPhone and computer', href: PRONO_WEB_APP },
           { label: 'Telegram channel', href: PRONO_TELEGRAM },
         ],
       },
@@ -424,14 +419,15 @@ export const caseStudies: Record<string, CaseStudy> = {
           {
             heading: 'Технологии и запуск',
             paragraphs: [
-              'Android-приложение создано на React Native и Expo. Оно скачивается прямо с сайта, размещённого на Firebase. Версия для iPhone запланирована.',
+              'Приложение создано на React Native и Expo и размещено на Firebase. На Android оно скачивается прямо с сайта. На iPhone и на компьютере оно работает в браузере: на iPhone его добавляют на экран «Домой» из Safari, и оно открывается как обычное приложение.',
             ],
           },
         ],
         tryTitle: 'Попробовать PronoMax',
-        tryText: 'Android-приложение скачивается с сайта, семь дней VIP — в подарок.',
+        tryText: 'На Android, iPhone или компьютере, семь дней VIP — в подарок при регистрации.',
         actions: [
-          { label: 'Открыть сайт', href: PRONO_SITE },
+          { label: 'Скачать для Android', href: PRONO_SITE },
+          { label: 'iPhone и компьютер', href: PRONO_WEB_APP },
           { label: 'Telegram-канал', href: PRONO_TELEGRAM },
         ],
       },

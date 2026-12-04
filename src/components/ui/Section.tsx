@@ -20,7 +20,7 @@ export function Section({ id, label, title, children }: SectionProps) {
         <p className="tracking-label text-muted text-sm font-semibold uppercase">{label}</p>
         <h2
           id={`${id}-title`}
-          className="font-display mt-4 max-w-3xl text-3xl leading-tight font-extrabold tracking-tight lg:text-5xl"
+          className="font-display mt-4 max-w-3xl text-2xl leading-tight font-extrabold tracking-tight hyphens-auto sm:text-3xl lg:text-5xl"
         >
           {title}
         </h2>

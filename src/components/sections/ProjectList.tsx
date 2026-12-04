@@ -1,13 +1,13 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router'
-import { projects, type Project } from '../../data/projects'
+import { hasPage, projects, type Project } from '../../data/projects'
 import { getDict, type Lang } from '../../i18n'
 import { Section } from '../ui/Section'
-import { Tag } from '../ui/Tag'
+import { StatusTag } from '../ui/StatusTag'
 
 function Row({ project, index, lang }: { project: Project; index: number; lang: Lang }) {
-  const t = getDict(lang)
   const live = project.status === 'live'
+  const linked = hasPage(project)
   const content = (
     <>
       <span
@@ -27,10 +27,10 @@ function Row({ project, index, lang }: { project: Project; index: number; lang: 
         <span className="text-muted text-sm">
           {project.category[lang]}, {project.year}
         </span>
-        <Tag variant={live ? 'solid' : 'dashed'}>{live ? t.status.live : t.status.inProgress}</Tag>
+        <StatusTag status={project.status} lang={lang} />
       </span>
       <span className="hidden w-6 shrink-0 lg:block">
-        {live && (
+        {linked && (
           <ArrowRight
             aria-hidden="true"
             size={22}
@@ -44,7 +44,7 @@ function Row({ project, index, lang }: { project: Project; index: number; lang: 
 
   return (
     <li className={`border-t ${live ? 'border-paper' : 'border-line'}`}>
-      {live ? (
+      {linked ? (
         <Link
           to={`/${lang}/projects/${project.slug}`}
           className={`group ${layout} hover:bg-surface transition-colors duration-150`}

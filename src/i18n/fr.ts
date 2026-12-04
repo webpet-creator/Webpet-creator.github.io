@@ -19,7 +19,7 @@ export const fr = {
   hero: {
     role: 'Développeur web et bots Telegram',
     statement:
-      'Je construis des bots Telegram, des sites et des applications pour des besoins concrets. Deux sont en ligne : un service d’envoi de colis entre la Russie et l’Afrique, et une application de pronostics sportifs.',
+      'Je construis des bots Telegram, des sites et des applications pour des besoins concrets. Le dernier, PronoMax, est une application de pronostics sportifs disponible sur Android et sur iPhone.',
     cardLabel: 'Projet n° 01',
     imageNeeded: '[IMAGE NEEDED] capture du bot',
     typeLabel: 'Type',
@@ -39,28 +39,37 @@ export const fr = {
   },
   status: {
     live: 'En ligne',
+    paused: 'En pause',
     inProgress: 'En cours',
   },
   projects: {
     label: 'Projets',
-    title: 'Deux projets en ligne',
+    title: 'Projets réalisés',
   },
   skills: {
     label: 'Compétences',
-    title: 'Ce que je peux construire pour vous',
+    title: 'Ce que je sais faire',
     usedIn: 'Utilisé dans',
     items: {
-      bots: {
-        title: 'Bots Telegram',
-        text: 'Des parcours complets dans Telegram : inscription, publication d’annonces, recherche, validation par des administrateurs, abonnements, plusieurs langues.',
-      },
       web: {
-        title: 'Sites web',
-        text: 'Des sites clairs et rapides, du site vitrine au site avec comptes et base de données.',
+        title: 'Développement web',
+        text: 'Les bases de la programmation et du développement web, mises en pratique sur mes propres projets.',
       },
-      deploy: {
-        title: 'Mise en ligne',
-        text: 'J’installe et je maintiens moi-même le serveur : votre outil ne reste pas sur mon ordinateur, il tourne.',
+      data: {
+        title: 'Bases de données',
+        text: 'Requêtes SQL simples et notions de conception de bases de données relationnelles.',
+      },
+      tools: {
+        title: 'Outils de développement',
+        text: 'Dépôts GitHub pour stocker et publier mes projets, y compris ce portfolio.',
+      },
+      business: {
+        title: 'Gestion et analyse de données',
+        text: 'Utilisation du logiciel de gestion 1C, et traitement statistique des données avec SPSS.',
+      },
+      ai: {
+        title: 'Intelligence artificielle',
+        text: 'J’utilise les outils d’IA pour chercher, analyser, résoudre des problèmes et m’aider à développer. Je sais formuler des consignes précises pour en tirer un résultat fiable.',
       },
     },
   },

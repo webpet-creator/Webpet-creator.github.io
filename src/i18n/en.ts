@@ -20,7 +20,7 @@ export const en: Dict = {
   hero: {
     role: 'Web and Telegram bot developer',
     statement:
-      'I build Telegram bots, websites and apps for real needs. Two are live: a parcel-sending service between Russia and Africa, and a sports predictions app.',
+      'I build Telegram bots, websites and apps for real needs. The latest, PronoMax, is a sports predictions app available on Android and iPhone.',
     cardLabel: 'Project no. 01',
     imageNeeded: '[IMAGE NEEDED] bot screenshot',
     typeLabel: 'Type',
@@ -40,28 +40,37 @@ export const en: Dict = {
   },
   status: {
     live: 'Live',
+    paused: 'On hold',
     inProgress: 'In progress',
   },
   projects: {
     label: 'Projects',
-    title: 'Two projects live',
+    title: 'Completed projects',
   },
   skills: {
     label: 'Skills',
-    title: 'What I can build for you',
+    title: 'What I know',
     usedIn: 'Used in',
     items: {
-      bots: {
-        title: 'Telegram bots',
-        text: 'Complete flows inside Telegram: sign-up, posting listings, search, admin approval, subscriptions, several languages.',
-      },
       web: {
-        title: 'Websites',
-        text: 'Clear, fast websites, from a simple showcase to a site with accounts and a database.',
+        title: 'Web development',
+        text: 'The basics of programming and web development, put into practice on my own projects.',
       },
-      deploy: {
-        title: 'Going live',
-        text: 'I set up and maintain the server myself: your tool does not stay on my laptop, it runs.',
+      data: {
+        title: 'Databases',
+        text: 'Simple SQL queries and the fundamentals of relational database design.',
+      },
+      tools: {
+        title: 'Development tools',
+        text: 'GitHub repositories to store and publish my projects, including this portfolio.',
+      },
+      business: {
+        title: 'Business software and data analysis',
+        text: 'Using the 1C business management software, and statistical data processing with SPSS.',
+      },
+      ai: {
+        title: 'Artificial intelligence',
+        text: 'I use AI tools to research, analyse, solve problems and help me build software. I know how to write precise instructions to get reliable results from them.',
       },
     },
   },

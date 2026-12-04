@@ -68,10 +68,12 @@ dépendance sans justifier : pourquoi, ce qu'elle apporte, pourquoi pas une solu
 - Ne jamais inventer client, chiffre, entreprise, résultat, expérience, diplôme, compétence ou
   témoignage. Information manquante : `[CONTENT NEEDED]`. Image manquante : `[IMAGE NEEDED]`.
 - Ton humain, précis, simple. Pas de phrases marketing génériques.
-- Compétences affichées : Python et aiogram, HTML, CSS, JavaScript, PHP, SQL et MySQL,
-  déploiement sur VPS Linux. C#, Cisco Packet Tracer et Android restent en retrait.
-- Projets en ligne et achevés : Kilos Russie ↔ Afrique (bot, canal et site) et PronoMax
-  (application Android et site). Le site ne montre que des projets achevés et en ligne : pas de
+- Compétences (liste de Pierre, déc. 2026, niveau « connaissances de base » sauf l'IA) :
+  Python, JavaScript, HTML, CSS ; SQL, MySQL ; GitHub ; 1C, SPSS ; outils d'IA et prompt
+  engineering. Ne rien ajouter sans son accord. Ne pas prétendre à un niveau avancé.
+- Projets : PronoMax (en ligne : Android, iPhone et ordinateur), mis en avant dans le hero ;
+  Kilos Russie ↔ Afrique (en pause depuis décembre 2026 : page conservée, sans lien vers le
+  site ni bouton « essayer »). Le site ne montre que des projets achevés et en ligne : pas de
   section « en cours ».
 - Kilos : décrire le modèle (gratuit, porté par les dons), jamais de montants. Les chiffres
   d'usage ne viennent que d'une source réelle (le site de Kilos) et portent leur date.
