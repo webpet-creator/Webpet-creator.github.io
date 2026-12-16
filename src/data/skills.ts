@@ -8,5 +8,5 @@ export const skillGroups = [
   { id: 'data', tags: ['SQL', 'MySQL'], usedIn: [] },
   { id: 'tools', tags: ['GitHub'], usedIn: [] },
   { id: 'business', tags: ['1C', 'SPSS'], usedIn: [] },
-  { id: 'ai', tags: ['Prompt engineering'], usedIn: ['pronomax'] },
+  { id: 'ai', tags: ['Prompt engineering'], usedIn: ['pronomax', 'code-quest'] },
 ] as const

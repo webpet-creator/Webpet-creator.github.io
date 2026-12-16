@@ -20,7 +20,7 @@ export const ru: Dict = {
   hero: {
     role: 'Разработчик сайтов и Telegram-ботов',
     statement:
-      'Я создаю Telegram-ботов, сайты и приложения для реальных задач. Последний, PronoMax, — приложение со спортивными прогнозами для Android и iPhone.',
+      'Я создаю Telegram-ботов, сайты и приложения для реальных задач. Мои последние проекты: PronoMax — приложение со спортивными прогнозами для Android и iPhone, и Code Quest — игра для ПК, которая учит программировать.',
     cardLabel: 'Проект № 01',
     imageNeeded: '[IMAGE NEEDED] скриншот бота',
     typeLabel: 'Тип',

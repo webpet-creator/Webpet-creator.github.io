@@ -32,13 +32,15 @@ export function ProjectDetail({ lang }: { lang: Lang }) {
         </Link>
 
         <div className="mt-8 flex items-center gap-5">
-          <img
-            src={study.logo.src}
-            width={study.logo.width}
-            height={study.logo.height}
-            alt={text.logoAlt}
-            className="size-16 rounded-md lg:size-20"
-          />
+          {study.logo && (
+            <img
+              src={study.logo.src}
+              width={study.logo.width}
+              height={study.logo.height}
+              alt={text.logoAlt}
+              className="size-16 rounded-md lg:size-20"
+            />
+          )}
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <p className="tracking-label text-muted text-sm font-semibold uppercase">
               {project.category[lang]} · {project.year}
@@ -78,18 +80,22 @@ export function ProjectDetail({ lang }: { lang: Lang }) {
 
       <div className="border-line border-t">
         <Container className="grid gap-14 py-16 lg:grid-cols-12 lg:gap-6 lg:py-24">
-          <figure className="lg:sticky lg:top-8 lg:col-span-4 lg:self-start">
-            <img
-              src={study.screenshot.src}
-              width={study.screenshot.width}
-              height={study.screenshot.height}
-              alt={text.screenshotAlt}
-              loading="lazy"
-              className="border-line-strong w-full max-w-sm rounded-md border"
-            />
-          </figure>
+          {study.screenshot && (
+            <figure className="lg:sticky lg:top-8 lg:col-span-4 lg:self-start">
+              <img
+                src={study.screenshot.src}
+                width={study.screenshot.width}
+                height={study.screenshot.height}
+                alt={text.screenshotAlt}
+                loading="lazy"
+                className="border-line-strong w-full max-w-sm rounded-md border"
+              />
+            </figure>
+          )}
 
-          <div className="flex flex-col gap-16 lg:col-span-7 lg:col-start-6">
+          <div
+            className={`flex flex-col gap-16 ${study.screenshot ? 'lg:col-span-7 lg:col-start-6' : 'lg:col-span-8'}`}
+          >
             {text.sections.map((section) => (
               <section key={section.heading}>
                 <h2 className="font-display text-2xl leading-tight font-extrabold lg:text-3xl">

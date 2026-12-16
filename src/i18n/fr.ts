@@ -19,7 +19,7 @@ export const fr = {
   hero: {
     role: 'Développeur web et bots Telegram',
     statement:
-      'Je construis des bots Telegram, des sites et des applications pour des besoins concrets. Le dernier, PronoMax, est une application de pronostics sportifs disponible sur Android et sur iPhone.',
+      'Je construis des bots Telegram, des sites et des applications pour des besoins concrets. Mes projets récents : PronoMax, une application de pronostics sportifs sur Android et iPhone, et Code Quest, un jeu pour PC qui apprend à programmer.',
     cardLabel: 'Projet n° 01',
     imageNeeded: '[IMAGE NEEDED] capture du bot',
     typeLabel: 'Type',

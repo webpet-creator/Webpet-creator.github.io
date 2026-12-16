@@ -58,6 +58,25 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: 'code-quest',
+    name: 'Code Quest',
+    status: 'live',
+    year: 2026,
+    category: { fr: 'Jeu PC (Windows)', en: 'PC game (Windows)', ru: 'Игра для ПК (Windows)' },
+    summary: {
+      fr: 'Un jeu d’aventure dans un style manga pour apprendre la programmation : missions en code, duels entre joueurs, mises à jour automatiques.',
+      en: 'A manga-style adventure game to learn programming: coding missions, player duels, automatic updates.',
+      ru: 'Приключенческая игра в стиле манги для изучения программирования: миссии с кодом, дуэли игроков, автоматические обновления.',
+    },
+    stack: ['Electron'],
+    links: [
+      {
+        label: 'GitHub — Code Quest',
+        href: 'https://github.com/webpet-creator/code-quest-releases/releases/latest',
+      },
+    ],
+  },
+  {
     slug: 'kilos-russie-afrique',
     name: 'Kilos Russie ↔ Afrique',
     status: 'paused',

@@ -72,6 +72,8 @@ dépendance sans justifier : pourquoi, ce qu'elle apporte, pourquoi pas une solu
   Python, JavaScript, HTML, CSS ; SQL, MySQL ; GitHub ; 1C, SPSS ; outils d'IA et prompt
   engineering. Ne rien ajouter sans son accord. Ne pas prétendre à un niveau avancé : chaque bloc affiche « Niveau : bases ».
 - Projets : PronoMax (en ligne : Android, iPhone et ordinateur), mis en avant dans le hero ;
+  Code Quest (jeu PC Windows, version 1.1.0, téléchargement via la page « latest » des
+  versions GitHub ; aucune capture fournie pour l'instant) ;
   Kilos Russie ↔ Afrique (en pause depuis décembre 2026 : page conservée, sans lien vers le
   site ni bouton « essayer »). Le site ne montre que des projets achevés et en ligne : pas de
   section « en cours ».

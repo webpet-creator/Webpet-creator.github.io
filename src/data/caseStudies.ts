@@ -26,14 +26,17 @@ export interface CaseStudyText {
 }
 
 export interface CaseStudy {
-  screenshot: { src: string; width: number; height: number }
-  logo: { src: string; width: number; height: number }
+  /** Facultatifs : sans image réelle, la page s'en passe. */
+  screenshot?: { src: string; width: number; height: number }
+  logo?: { src: string; width: number; height: number }
   text: Record<Lang, CaseStudyText>
 }
 
 const PRONO_SITE = 'https://pronomax-6c96b.web.app/'
 const PRONO_WEB_APP = 'https://pronomax-6c96b.web.app/app'
 const PRONO_TELEGRAM = 'https://t.me/PronoMax_Agent'
+/** Page de la dernière version : reste valable à chaque nouvelle version du jeu. */
+const CODE_QUEST_DOWNLOAD = 'https://github.com/webpet-creator/code-quest-releases/releases/latest'
 
 /** Une étude de cas par slug de projet `live`. */
 export const caseStudies: Record<string, CaseStudy> = {
@@ -430,6 +433,130 @@ export const caseStudies: Record<string, CaseStudy> = {
           { label: 'iPhone и компьютер', href: PRONO_WEB_APP },
           { label: 'Telegram-канал', href: PRONO_TELEGRAM },
         ],
+      },
+    },
+  },
+  'code-quest': {
+    text: {
+      fr: {
+        role: 'Idée, conception et mise en ligne',
+        launched: 'Décembre 2026',
+        screenshotAlt: '',
+        logoAlt: '',
+        sections: [
+          {
+            heading: 'L’idée',
+            paragraphs: [
+              'Au départ, je voulais un moyen d’apprendre moi-même la programmation. Code Quest en fait un jeu d’aventure, dans un style manga, ouvert à tous les débutants.',
+            ],
+          },
+          {
+            heading: 'Comment ça marche',
+            items: [
+              'On crée son personnage, puis on choisit sa voie : la première disponible est le développement web.',
+              'Chaque mission se résout en écrivant du code, et le paysage réagit à ce que l’on écrit.',
+              'Des duels de code opposent des joueurs du même niveau ; un bot prend le relais quand personne n’est disponible.',
+              'Un boss attend à la fin de chaque chapitre.',
+            ],
+          },
+          {
+            heading: 'Décisions de conception',
+            items: [
+              'Sortir une première version publique avec une seule voie, puis ajouter les autres par mises à jour, plutôt que d’attendre que tout soit terminé.',
+              'Pouvoir suivre un seul langage, sans passer par une voie métier.',
+              'Laisser de la place à la créativité du joueur dans son propre univers.',
+            ],
+          },
+          {
+            heading: 'Distribution',
+            paragraphs: [
+              'Code Quest est un logiciel pour PC Windows. L’installateur se télécharge depuis la page des versions sur GitHub, et le jeu installé récupère lui-même les mises à jour.',
+            ],
+          },
+        ],
+        tryTitle: 'Jouer à Code Quest',
+        tryText: 'Pour PC Windows. Une fois installé, le jeu se met à jour tout seul.',
+        actions: [{ label: 'Télécharger pour Windows', href: CODE_QUEST_DOWNLOAD }],
+      },
+      en: {
+        role: 'Idea, design and launch',
+        launched: 'December 2026',
+        screenshotAlt: '',
+        logoAlt: '',
+        sections: [
+          {
+            heading: 'The idea',
+            paragraphs: [
+              'I first wanted a way to learn programming myself. Code Quest turns it into a manga-style adventure game, open to every beginner.',
+            ],
+          },
+          {
+            heading: 'How it works',
+            items: [
+              'You create your character, then choose your path: the first one available is web development.',
+              'Each mission is solved by writing code, and the landscape reacts to what you write.',
+              'Code duels pit players of the same level against each other; a bot steps in when nobody is available.',
+              'A boss waits at the end of every chapter.',
+            ],
+          },
+          {
+            heading: 'Design decisions',
+            items: [
+              'Ship a first public version with a single path, then add the others through updates, rather than waiting for everything to be finished.',
+              'Let players follow a single language, without going through a career path.',
+              'Leave room for the player’s creativity in their own world.',
+            ],
+          },
+          {
+            heading: 'Distribution',
+            paragraphs: [
+              'Code Quest is a Windows PC program. The installer is downloaded from the releases page on GitHub, and the installed game fetches its own updates.',
+            ],
+          },
+        ],
+        tryTitle: 'Play Code Quest',
+        tryText: 'For Windows PCs. Once installed, the game updates itself.',
+        actions: [{ label: 'Download for Windows', href: CODE_QUEST_DOWNLOAD }],
+      },
+      ru: {
+        role: 'Идея, проектирование и запуск',
+        launched: 'Декабрь 2026',
+        screenshotAlt: '',
+        logoAlt: '',
+        sections: [
+          {
+            heading: 'Идея',
+            paragraphs: [
+              'Сначала я искал способ самому научиться программировать. Code Quest превращает это в приключенческую игру в стиле манги, открытую для всех новичков.',
+            ],
+          },
+          {
+            heading: 'Как это работает',
+            items: [
+              'Игрок создаёт персонажа и выбирает направление: первым доступно веб-разработка.',
+              'Каждая миссия решается кодом, а мир вокруг реагирует на то, что пишет игрок.',
+              'В дуэлях сражаются игроки одного уровня; если соперника нет, его заменяет бот.',
+              'В конце каждой главы ждёт босс.',
+            ],
+          },
+          {
+            heading: 'Проектные решения',
+            items: [
+              'Выпустить первую публичную версию с одним направлением и добавлять остальные обновлениями, а не ждать, пока всё будет готово.',
+              'Можно изучать один язык, не выбирая профессиональное направление.',
+              'Оставить место для творчества игрока в его собственном мире.',
+            ],
+          },
+          {
+            heading: 'Распространение',
+            paragraphs: [
+              'Code Quest — программа для ПК на Windows. Установщик скачивается со страницы версий на GitHub, а установленная игра сама загружает обновления.',
+            ],
+          },
+        ],
+        tryTitle: 'Играть в Code Quest',
+        tryText: 'Для ПК на Windows. После установки игра обновляется сама.',
+        actions: [{ label: 'Скачать для Windows', href: CODE_QUEST_DOWNLOAD }],
       },
     },
   },
